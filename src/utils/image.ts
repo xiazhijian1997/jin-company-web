@@ -21,11 +21,18 @@ export function resolveImageUrl(path: string): string {
   if (path.startsWith('http://') || path.startsWith('https://')) {
     return path
   }
+  
+  // Use BASE_URL for public assets
+  if (path.startsWith('/images/')) {
+    const base = import.meta.env.BASE_URL || '/'
+    return `${base}${path.slice(1)}`
+  }
 
   // In mock mode or dev, use placeholder or static assets
   if (USE_MOCK || !path.startsWith('/api/')) {
     // Try to serve from public folder; fallback to placeholder
-    return path
+    const base = import.meta.env.BASE_URL || '/'
+    return path.startsWith('/') ? `${base}${path.slice(1)}` : path
   }
 
   // Production: API file preview

@@ -1,5 +1,7 @@
 import type { CompanyInfo, HistoryItem, Facility } from '@/types/company'
 
+const base = import.meta.env.BASE_URL || '/'
+
 export const mockCompanyInfo: CompanyInfo = {
   id: 1,
   name: '金城産業',
@@ -22,9 +24,9 @@ export const mockCompanyInfo: CompanyInfo = {
     '金属くず商許可',
   ],
   imageUrls: [
-    '/images/company/facility-overview.jpg',
-    '/images/company/yard-1.jpg',
-    '/images/company/processing-1.jpg',
+    `${base}images/company/facility-overview.jpg`,
+    `${base}images/company/yard-1.jpg`,
+    `${base}images/company/processing-1.jpg`,
   ],
 }
 
@@ -45,28 +47,28 @@ export const mockFacilities: Facility[] = [
     id: 1,
     name: 'メインヤード',
     description: '約5,000㎡の広大なヤード。大型トラックの直接乗り入れ可能。スクラップの分別・保管エリアを完備。',
-    imageUrl: '/images/company/main-yard.jpg',
+    imageUrl: `${base}images/company/main-yard.jpg`,
     area: '5,000㎡',
   },
   {
     id: 2,
     name: '分析・選別室',
     description: '蛍光X線分析装置（XRF）を完備。持込品をその場で成分分析し、適正価格を提示します。',
-    imageUrl: '/images/company/analysis-room.jpg',
+    imageUrl: `${base}images/company/analysis-room.jpg`,
     area: '200㎡',
   },
   {
     id: 3,
     name: '希少金属保管庫',
     description: '温度・湿度管理された専用保管庫。メッキ品・超硬合金などの貴重品を安全に管理。',
-    imageUrl: '/images/company/rare-vault.jpg',
+    imageUrl: `${base}images/company/rare-vault.jpg`,
     area: '150㎡',
   },
   {
     id: 4,
     name: '場内販売コーナー',
     description: '整備済みスクラップ・二次原料の直売エリア。個人・業者問わずご来場いただけます。',
-    imageUrl: '/images/company/sales-corner.jpg',
+    imageUrl: `${base}images/company/sales-corner.jpg`,
     area: '500㎡',
   },
 ]

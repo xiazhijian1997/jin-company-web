@@ -13,9 +13,11 @@ interface BannerSlide {
   ctaSecondary?: { label: string; path: string }
 }
 
+const base = import.meta.env.BASE_URL || '/'
+
 const slides: BannerSlide[] = [
   {
-    image: '/images/banner/hero1.jpg',
+    image: `${base}images/banner/hero1.jpg`,
     tag: '創業40年の専門技術',
     title: '金属スクラップを\n適正価格で買取',
     subtitle: '銅・鉄・アルミから超硬合金・メッキ品まで\n蛍光X線分析装置による精密査定',
@@ -23,7 +25,7 @@ const slides: BannerSlide[] = [
     ctaSecondary: { label: '取扱品目を見る', path: '/products' },
   },
   {
-    image: '/images/banner/hero2.jpg',
+    image: `${base}images/banner/hero2.jpg`,
     tag: '希少金属 高価買取',
     title: 'メッキ品・超硬合金\n専門買取',
     subtitle: '銀メッキ・金メッキ・パラジウム・タングステン\n他社では難しい希少金属を専門査定',
@@ -31,7 +33,7 @@ const slides: BannerSlide[] = [
     ctaSecondary: { label: 'お問い合わせ', path: '/contact' },
   },
   {
-    image: '/images/banner/hero3.jpg',
+    image: `${base}images/banner/hero3.jpg`,
     tag: '集荷・引取対応',
     title: '愛知・岐阜・三重\n広域集荷対応',
     subtitle: '大量スクラップはお伺いして引取ります\nまずはお電話でご相談ください',
@@ -39,7 +41,7 @@ const slides: BannerSlide[] = [
     ctaSecondary: { label: 'ご利用の流れ', path: '/company' },
   },
   {
-    image: '/images/banner/hero4.jpg',
+    image: `${base}images/banner/hero4.jpg`,
     tag: '場内販売も実施中',
     title: '整備済みスクラップ\n直接販売',
     subtitle: '銅・アルミ・ステンレスなど整備済み素材を直売\n個人・業者問わずご来場歓迎',
@@ -47,7 +49,7 @@ const slides: BannerSlide[] = [
     ctaSecondary: { label: 'お問い合わせ', path: '/contact' },
   },
   {
-    image: '/images/banner/hero5.jpg',
+    image: `${base}images/banner/hero5.jpg`,
     tag: '採用情報',
     title: '一緒に働く仲間を\n募集しています',
     subtitle: '未経験歓迎・正社員登用あり\n安定した環境でキャリアを築きましょう',

@@ -1,5 +1,7 @@
 import type { Category } from '@/types/product'
 
+const base = import.meta.env.BASE_URL || '/'
+
 export const mockCategories: Category[] = [
   // 希少金属
   {
@@ -8,7 +10,7 @@ export const mockCategories: Category[] = [
     nameEn: 'Plated Metals',
     description: '銀メッキ・金メッキ・ロジウムメッキなど各種メッキ品を高価買取。リードフレーム、コネクタ、装飾品など幅広く対応します。',
     type: 'rare',
-    imageUrl: '/images/categories/plated.jpg',
+    imageUrl: `${base}images/categories/plated.jpg`,
     sortOrder: 1,
     productCount: 8,
   },
@@ -18,7 +20,7 @@ export const mockCategories: Category[] = [
     nameEn: 'Cemented Carbide',
     description: 'タングステンカーバイド（WC）を主成分とする超硬合金。ドリル・エンドミル・チップ・ダイスなど工具類を専門的に査定します。',
     type: 'rare',
-    imageUrl: '/images/categories/carbide.jpg',
+    imageUrl: `${base}images/categories/carbide.jpg`,
     sortOrder: 2,
     productCount: 6,
   },
@@ -28,7 +30,7 @@ export const mockCategories: Category[] = [
     nameEn: 'Palladium & Platinum',
     description: '触媒・電子部品に含まれるパラジウム、プラチナを精密分析のうえ適正価格で買取。自動車触媒・工業用触媒も対応。',
     type: 'rare',
-    imageUrl: '/images/categories/platinum.jpg',
+    imageUrl: `${base}images/categories/platinum.jpg`,
     sortOrder: 3,
     productCount: 4,
   },
@@ -38,7 +40,7 @@ export const mockCategories: Category[] = [
     nameEn: 'Rare Earth Materials',
     description: 'ネオジム磁石・サマリウムコバルト磁石など希土類含有品。モーター・スピーカー・各種電子機器から回収します。',
     type: 'rare',
-    imageUrl: '/images/categories/rareearth.jpg',
+    imageUrl: `${base}images/categories/rareearth.jpg`,
     sortOrder: 4,
     productCount: 5,
   },
@@ -49,7 +51,7 @@ export const mockCategories: Category[] = [
     nameEn: 'Copper & Alloys',
     description: '上銅・込銅・電線銅・真鍮など銅系スクラップを高値で買取。純度・形状によって詳細査定を行います。',
     type: 'common',
-    imageUrl: '/images/categories/copper.jpg',
+    imageUrl: `${base}images/categories/copper.jpg`,
     sortOrder: 5,
     productCount: 12,
   },
@@ -59,7 +61,7 @@ export const mockCategories: Category[] = [
     nameEn: 'Iron & Cast Iron',
     description: '鉄スクラップ・鋳鉄・H形鋼など鉄系スクラップ全般。重量単位での大量買取に対応しています。',
     type: 'common',
-    imageUrl: '/images/categories/iron.jpg',
+    imageUrl: `${base}images/categories/iron.jpg`,
     sortOrder: 6,
     productCount: 8,
   },
@@ -69,7 +71,7 @@ export const mockCategories: Category[] = [
     nameEn: 'Aluminum',
     description: 'アルミ押出材・アルミダイカスト・アルミ缶・アルミ切粉など各種アルミスクラップを買取。',
     type: 'common',
-    imageUrl: '/images/categories/aluminum.jpg',
+    imageUrl: `${base}images/categories/aluminum.jpg`,
     sortOrder: 7,
     productCount: 9,
   },
@@ -79,7 +81,7 @@ export const mockCategories: Category[] = [
     nameEn: 'Stainless Steel',
     description: 'SUS304・SUS316・SUS430など各種ステンレス鋼。板・パイプ・棒材・切粉すべて対応。',
     type: 'common',
-    imageUrl: '/images/categories/stainless.jpg',
+    imageUrl: `${base}images/categories/stainless.jpg`,
     sortOrder: 8,
     productCount: 7,
   },
@@ -89,7 +91,7 @@ export const mockCategories: Category[] = [
     nameEn: 'Insulated Wire',
     description: '各種被覆電線・ケーブル類。VA線・VVF・CVケーブルなど電気工事・解体現場からのスクラップも歓迎。',
     type: 'common',
-    imageUrl: '/images/categories/wire.jpg',
+    imageUrl: `${base}images/categories/wire.jpg`,
     sortOrder: 9,
     productCount: 6,
   },

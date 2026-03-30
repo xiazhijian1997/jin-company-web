@@ -48,12 +48,13 @@ const showcasePrices = [
 ]
 
 // ── Hero image carousel ────────────────────────────────────────
+const base = import.meta.env.BASE_URL || '/'
 const heroImages = [
-  '/images/banner/hero1.jpg',
-  '/images/banner/hero2.jpg',
-  '/images/banner/hero3.jpg',
-  '/images/banner/hero4.jpg',
-  '/images/banner/hero5.jpg',
+  `${base}images/banner/hero1.jpg`,
+  `${base}images/banner/hero2.jpg`,
+  `${base}images/banner/hero3.jpg`,
+  `${base}images/banner/hero4.jpg`,
+  `${base}images/banner/hero5.jpg`,
 ]
 const heroIndex = ref(0)
 let heroTimer: ReturnType<typeof setInterval>
@@ -292,7 +293,7 @@ onBeforeUnmount(() => {
                 </div>
                 <el-button type="primary" link @click="router.push('/products/category/rare')">詳細を見る →</el-button>
               </div>
-              <div class="bento-img" style="background-image: url('/images/categories/platinum.jpg')"></div>
+              <div class="bento-img" :style="{ backgroundImage: `url(${base}images/categories/platinum.jpg)` }"></div>
             </div>
           </div>
 
@@ -304,7 +305,7 @@ onBeforeUnmount(() => {
                 <h3>銅・電線</h3>
                 <p>業界最高水準で買取。</p>
               </div>
-              <div class="bento-img" style="background-image: url('/images/categories/copper.jpg')"></div>
+              <div class="bento-img" :style="{ backgroundImage: `url(${base}images/categories/copper.jpg)` }"></div>
             </div>
           </div>
 
@@ -312,7 +313,7 @@ onBeforeUnmount(() => {
           <div class="bento-item aluminum">
             <div class="bento-inner">
               <div class="bento-content"><h3>アルミ</h3></div>
-              <div class="bento-img" style="background-image: url('/images/categories/aluminum.jpg')"></div>
+              <div class="bento-img" :style="{ backgroundImage: `url(${base}images/categories/aluminum.jpg)` }"></div>
             </div>
           </div>
 
@@ -320,7 +321,7 @@ onBeforeUnmount(() => {
           <div class="bento-item iron">
             <div class="bento-inner">
               <div class="bento-content"><h3>鉄屑・スクラップ</h3></div>
-              <div class="bento-img" style="background-image: url('/images/categories/iron.jpg')"></div>
+              <div class="bento-img" :style="{ backgroundImage: `url(${base}images/categories/iron.jpg)` }"></div>
             </div>
           </div>
 
@@ -331,7 +332,7 @@ onBeforeUnmount(() => {
                 <h3>ステンレス・特殊鋼</h3>
                 <p>成分に応じた適正査定。</p>
               </div>
-              <div class="bento-img" style="background-image: url('/images/categories/stainless.jpg')"></div>
+              <div class="bento-img" :style="{ backgroundImage: `url(${base}images/categories/stainless.jpg)` }"></div>
             </div>
           </div>
         </div>

@@ -1,12 +1,14 @@
 import type { OnSaleItem } from '@/types/onsale'
 
-export const mockOnsaleItems: OnSaleItem[] = [
+const base = import.meta.env.BASE_URL || '/'
+
+export const mockOnSaleItems: OnSaleItem[] = [
   {
     id: 1,
     name: '上銅（ピカ銅）バラ売り',
     description: '整理済みの裸銅線・銅棒。工場・業者の方に最適。小口から大口まで対応。',
     categoryName: '銅・銅合金',
-    imageUrls: ['/images/onsale/copper-pika-sale.jpg'],
+    imageUrls: [`${base}images/onsale/copper-pika-sale.jpg`],
     price: 1050,
     priceUnit: 'kg',
     quantity: 500,
@@ -19,7 +21,7 @@ export const mockOnsaleItems: OnSaleItem[] = [
     name: 'アルミ押出材（6000系）',
     description: 'サッシ解体品。長さ1〜4m。切断加工対応可。まとめ買い歓迎。',
     categoryName: 'アルミニウム',
-    imageUrls: ['/images/onsale/aluminum-extrusion-sale.jpg'],
+    imageUrls: [`${base}images/onsale/aluminum-extrusion-sale.jpg`],
     price: 160,
     priceUnit: 'kg',
     quantity: 2000,
@@ -32,7 +34,7 @@ export const mockOnsaleItems: OnSaleItem[] = [
     name: 'SUS304 端材・切断品',
     description: '板厚2〜6mm。サイズ不揃いだが状態良好。少量から購入可。',
     categoryName: 'ステンレス',
-    imageUrls: ['/images/onsale/sus304-offcut.jpg'],
+    imageUrls: [`${base}images/onsale/sus304-offcut.jpg`],
     price: 100,
     priceUnit: 'kg',
     quantity: 800,
@@ -45,7 +47,7 @@ export const mockOnsaleItems: OnSaleItem[] = [
     name: '超硬バイト・ホルダー（鉄付き）',
     description: '超硬チップ付き旋盤バイト。鉄ホルダー込みでの販売。超硬部分のみ取外し後の二次利用に。',
     categoryName: '超硬合金',
-    imageUrls: ['/images/onsale/carbide-tool-sale.jpg'],
+    imageUrls: [`${base}images/onsale/carbide-tool-sale.jpg`],
     price: 800,
     priceUnit: 'kg',
     quantity: 150,
@@ -58,7 +60,7 @@ export const mockOnsaleItems: OnSaleItem[] = [
     name: '真鍮バルブ・継手類',
     description: '水道工事解体品。各サイズ混合。個数・重量どちらでもご相談可。',
     categoryName: '銅・銅合金',
-    imageUrls: ['/images/onsale/brass-valve.jpg'],
+    imageUrls: [`${base}images/onsale/brass-valve.jpg`],
     price: 620,
     priceUnit: 'kg',
     quantity: 300,
@@ -71,7 +73,7 @@ export const mockOnsaleItems: OnSaleItem[] = [
     name: '鉄H形鋼（SS400）',
     description: '解体現場からの引取品。長さ6m前後。切断可。大量在庫あり。',
     categoryName: '鉄・鋳鉄',
-    imageUrls: ['/images/onsale/iron-hbeam.jpg'],
+    imageUrls: [`${base}images/onsale/iron-hbeam.jpg`],
     price: 42,
     priceUnit: 'kg',
     quantity: 10000,
@@ -84,7 +86,7 @@ export const mockOnsaleItems: OnSaleItem[] = [
     name: 'VVFケーブル（残巻・ハーフ）',
     description: '1.6mm・2.0mm各種。残量50m〜。電気工事業者の方に最適。',
     categoryName: '被覆電線',
-    imageUrls: ['/images/onsale/vvf-halfroll.jpg'],
+    imageUrls: [`${base}images/onsale/vvf-halfroll.jpg`],
     price: 450,
     priceUnit: 'kg',
     quantity: 200,

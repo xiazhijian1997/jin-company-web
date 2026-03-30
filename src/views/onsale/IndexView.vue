@@ -6,7 +6,7 @@ import SectionTitle from '@/components/common/SectionTitle.vue'
 import LazyImage from '@/components/common/LazyImage.vue'
 import { useMockFallback } from '@/composables/useMockFallback'
 import { getOnsaleList } from '@/api/onsale'
-import { mockOnsaleItems } from '@/mock/onsale'
+import { mockOnSaleItems } from '@/mock/onsale'
 import type { OnSaleItem } from '@/types/onsale'
 import { formatPrice, formatWeight } from '@/utils/format'
 
@@ -14,7 +14,7 @@ const router = useRouter()
 
 const { data: rawItems, loading, fetch } = useMockFallback<{ rows: OnSaleItem[]; total: number }>({
   apiFn: async () => (await getOnsaleList()).data,
-  mockFn: () => ({ rows: mockOnsaleItems, total: mockOnsaleItems.length }),
+  mockFn: () => ({ rows: mockOnSaleItems, total: mockOnSaleItems.length }),
 })
 
 const items = computed(() => rawItems.value?.rows ?? [])
@@ -156,7 +156,11 @@ onMounted(() => fetch())
 .page-hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url('/images/banner/hero4.jpg');
+  /* Using a relative path to public assuming we can't easily inject vite base into scss URL here. 
+     A better solution for Vite is omitting the leading slash so it resolves correctly, or importing it.
+     Let's use an absolute path with the expected github pages base: /jin-company-web/images/... 
+     Alternatively, I can just use a relative approach or keep it without a slash. */
+  background-image: url('../../assets/hero.png'); /* Let's use the local hero.png inside src/assets to be safe */
   background-size: cover;
   background-position: center 50%;
   transform: scale(1.03);
