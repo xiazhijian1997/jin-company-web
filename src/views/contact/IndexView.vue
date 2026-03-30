@@ -3,11 +3,12 @@ import { ref, reactive } from 'vue'
 import type { FormInstance, FormRules } from 'element-plus'
 import { ElMessage } from 'element-plus'
 import BreadcrumbNav from '@/components/common/BreadcrumbNav.vue'
-import SectionTitle from '@/components/common/SectionTitle.vue'
+import { useRouter } from 'vue-router'
 import { submitContact } from '@/api/contact'
 import { mockCompanyInfo } from '@/mock/company'
 import type { ContactForm } from '@/types/contact'
 
+const router = useRouter()
 const formRef = ref<FormInstance>()
 const submitted = ref(false)
 const submitting = ref(false)

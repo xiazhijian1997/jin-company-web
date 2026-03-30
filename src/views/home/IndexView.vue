@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 import { useRouter } from 'vue-router'
-import { ArrowRight, Timer, Money, Van, Aim, Message } from '@element-plus/icons-vue'
+import { ArrowRight, Timer, Money, Van, Aim } from '@element-plus/icons-vue'
 import SectionTitle from '@/components/common/SectionTitle.vue'
 import PriceTicker from '@/components/common/PriceTicker.vue'
 import { useMockFallback } from '@/composables/useMockFallback'
@@ -12,7 +12,7 @@ import type { Category } from '@/types/product'
 const router = useRouter()
 
 // ── Categories ────────────────────────────────────────────────
-const { data: categories, loading: catLoading, fetch: fetchCategories } = useMockFallback<Category[]>({
+const { fetch: fetchCategories } = useMockFallback<Category[]>({
   apiFn: async () => (await getCategoryList()).data,
   mockFn: () => mockCategories,
 })
@@ -62,12 +62,6 @@ function startHeroSlide() {
   heroTimer = setInterval(() => {
     heroIndex.value = (heroIndex.value + 1) % heroImages.length
   }, 6000)
-}
-
-function goToHeroSlide(i: number) {
-  clearInterval(heroTimer)
-  heroIndex.value = i
-  startHeroSlide()
 }
 
 // ── Services ──────────────────────────────────────────────────

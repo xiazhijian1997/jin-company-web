@@ -2,7 +2,6 @@
 import { onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import BreadcrumbNav from '@/components/common/BreadcrumbNav.vue'
-import SectionTitle from '@/components/common/SectionTitle.vue'
 import LazyImage from '@/components/common/LazyImage.vue'
 import { useMockFallback } from '@/composables/useMockFallback'
 import { getCompanyInfo, getCompanyHistory, getFacilities } from '@/api/company'
@@ -10,7 +9,7 @@ import { mockCompanyInfo, mockHistory, mockFacilities } from '@/mock/company'
 
 const router = useRouter()
 
-const { data: company, loading: compLoading, fetch: fetchCompany } = useMockFallback({
+const { data: company, fetch: fetchCompany } = useMockFallback({
   apiFn: async () => (await getCompanyInfo()).data,
   mockFn: () => mockCompanyInfo,
 })
